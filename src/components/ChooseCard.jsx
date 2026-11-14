@@ -53,8 +53,8 @@ export default function ChooseCard() {
         { text: t("chooseCard.pf2"), included: true },
         { text: t("chooseCard.pf3"), included: true },
         { text: t("chooseCard.pf4"), included: true },
-        { text: t("chooseCard.pf5"), included: false },
-        { text: t("chooseCard.pf6"), included: false },
+        { text: t("chooseCard.pf5"), included: true },
+        { text: t("chooseCard.pf6"), included: true },
       ],
       facts: [
         { label: t("chooseCard.atmAccess"), value: "$2k / week" },
