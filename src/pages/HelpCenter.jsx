@@ -133,7 +133,7 @@ export default function HelpCenter() {
                 {t("helpCenter.backToHome")}
               </Link>
               <LanguageSwitcher />
-              <a href="https://crm.fiper.me" target="_blank" rel="noopener noreferrer" className="fp-btn fp-btn--secondary fp-btn--sm">
+              <a href="https://my.fiper.io/register" target="_blank" rel="noopener noreferrer" className="fp-btn fp-btn--secondary fp-btn--sm">
                 {t("nav.getYourCard")}
               </a>
             </div>

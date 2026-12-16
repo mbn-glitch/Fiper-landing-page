@@ -25,7 +25,7 @@ export default function StickyMobileCTA() {
       aria-hidden={!show}
     >
       <div className="px-4 py-3 bg-header backdrop-blur-[14px] border-t border-line">
-        <a href="https://crm.fiper.me" target="_blank" rel="noopener noreferrer" className="fp-btn fp-btn--primary fp-btn--block" tabIndex={show ? 0 : -1}>
+        <a href="https://my.fiper.io/register" target="_blank" rel="noopener noreferrer" className="fp-btn fp-btn--primary fp-btn--block" tabIndex={show ? 0 : -1}>
           {t("nav.getYourCard")}
           <Icon name="arrow-right" size="md" dir />
         </a>

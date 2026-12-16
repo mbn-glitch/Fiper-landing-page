@@ -79,7 +79,7 @@ export default function Navbar() {
 
           <div className="hidden lg:flex items-center gap-3">
             <LanguageSwitcher />
-            <a href="https://crm.fiper.me" target="_blank" rel="noopener noreferrer" className="fp-btn fp-btn--secondary fp-btn--sm">
+            <a href="https://my.fiper.io/register" target="_blank" rel="noopener noreferrer" className="fp-btn fp-btn--secondary fp-btn--sm">
               {t("nav.getYourCard")}
             </a>
           </div>
@@ -122,7 +122,7 @@ export default function Navbar() {
                 );
               })}
               <div className="pt-4">
-                <a href="https://crm.fiper.me" target="_blank" rel="noopener noreferrer" onClick={() => setMobileOpen(false)} className="fp-btn fp-btn--secondary fp-btn--block">
+                <a href="https://my.fiper.io/register" target="_blank" rel="noopener noreferrer" onClick={() => setMobileOpen(false)} className="fp-btn fp-btn--secondary fp-btn--block">
                   {t("nav.getYourCard")}
                 </a>
               </div>

@@ -122,7 +122,7 @@ export default function ChooseCard() {
                 </dl>
               </div>
 
-              <a href="https://crm.fiper.me" target="_blank" rel="noopener noreferrer" className={`fp-btn fp-btn--block ${plan.primary ? "fp-btn--primary" : "fp-btn--secondary"}`}>
+              <a href="https://my.fiper.io/register" target="_blank" rel="noopener noreferrer" className={`fp-btn fp-btn--block ${plan.primary ? "fp-btn--primary" : "fp-btn--secondary"}`}>
                 {plan.cta}
                 <Icon name="arrow-right" size="md" dir />
               </a>
