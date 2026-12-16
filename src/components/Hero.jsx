@@ -38,7 +38,7 @@ export default function Hero() {
         </motion.p>
 
         <motion.div variants={fadeUp} className="mt-10 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
-          <a href="https://crm.fiper.me" target="_blank" rel="noopener noreferrer" className="fp-btn fp-btn--primary">
+          <a href="https://my.fiper.io/register" target="_blank" rel="noopener noreferrer" className="fp-btn fp-btn--primary">
             {t("hero.cta1")}
             <Icon name="arrow-right" size="md" dir />
           </a>

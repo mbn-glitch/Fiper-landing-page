@@ -14,7 +14,7 @@ export default function FinalCTA() {
           </h2>
           <p className="mx-auto mt-6 max-w-2xl text-lg text-muted sm:text-xl">{t("finalCta.subtext")}</p>
           <div className="mt-10">
-            <a href="https://crm.fiper.me" target="_blank" rel="noopener noreferrer" className="fp-btn fp-btn--primary">
+            <a href="https://my.fiper.io/register" target="_blank" rel="noopener noreferrer" className="fp-btn fp-btn--primary">
               {t("finalCta.cta")}
               <Icon name="arrow-right" size="md" dir />
             </a>

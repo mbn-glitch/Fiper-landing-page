@@ -24,7 +24,7 @@ export default function HowItWorks() {
           ))}
         </ol>
         <Reveal className="mt-12 text-center">
-          <a href="https://crm.fiper.me" target="_blank" rel="noopener noreferrer" className="fp-btn fp-btn--secondary">
+          <a href="https://my.fiper.io/register" target="_blank" rel="noopener noreferrer" className="fp-btn fp-btn--secondary">
             {t("howItWorks.cta")}
             <Icon name="arrow-right" size="md" dir />
           </a>
